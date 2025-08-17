@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
+
+:root{
+  --head-color: #8EC5FF;
+}
+
+@font-face {
+  font-family: barlo;
+  src: url(./assets/fonts/BarlowCondensed-Medium.ttf);
+}
+
+@font-face {
+  font-family: barlo-light;
+  src: url(./assets/fonts/BarlowCondensed-Light.ttf);
+}
+
+@font-face {
+  font-family: barlo-regular;
+  src: url(./assets/fonts/BarlowCondensed-Regular.ttf);
+}
+
+@font-face {
+  font-family: barlo-bold;
+  src: url(./assets/fonts/BarlowCondensed-Bold.ttf);
+}
+
+@font-face {
+  font-family: cormorant;
+  src: url(./assets//fonts/CormorantGaramond-VariableFont_wght.ttf);
+}
+
+@font-face {
+  font-family: poppins;
+  src: url(./assets//fonts/Poppins-Medium.ttf);
+}
+
+@font-face {
+  font-family: poppins-regular;
+  src: url(./assets//fonts/Poppins-Regular.ttf);
+}
+
+
+.cyan-stroke {
+  -webkit-text-stroke: .1px #dee4e808; /* 1px stroke width, black color */
+  /* Fill color of the text */
+}
+
+
